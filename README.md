@@ -252,7 +252,7 @@ crate, add it as a dependency inside [*Cargo.toml*]:
 
 ```toml
 [dependencies]
-const-fixed = "0.1"
+const-fixed = "0.2"
 ```
 
 The *const-fixed* crate requires rustc version 1.93.0 or later.
@@ -291,7 +291,7 @@ To enable features, you can add the dependency like this to [*Cargo.toml*]:
 ```toml
 [dependencies.const-fixed]
 features = ["serde"]
-version = "0.1"
+version = "0.2"
 ```
 
 ## Experimental optional features
