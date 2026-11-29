@@ -252,7 +252,7 @@ crate, add it as a dependency inside [*Cargo.toml*]:
 
 ```toml
 [dependencies]
-const-fixed = "0.1"
+const-fixed = "0.2"
 ```
 
 The *const-fixed* crate requires rustc version 1.93.0 or later.
@@ -291,7 +291,7 @@ To enable features, you can add the dependency like this to [*Cargo.toml*]:
 ```toml
 [dependencies.const-fixed]
 features = ["serde"]
-version = "0.1"
+version = "0.2"
 ```
 
 ## Experimental optional features
@@ -355,7 +355,7 @@ shall be dual licensed as above, without any additional terms or conditions.
 [*num-traits* crate]: https://crates.io/crates/num-traits
 [*const-num-traits* crate]: https://crates.io/crates/const-num-traits
 [upstream *fixed*]: https://gitlab.com/tspiteri/fixed
-[`FixedConstNum`]: https://docs.rs/const-fixed/~0.1/const_fixed/traits/trait.FixedConstNum.html
+[`FixedConstNum`]: https://docs.rs/const-fixed/~0.2/const_fixed/traits/trait.FixedConstNum.html
 [*serde* crate]: https://crates.io/crates/serde
 [*typenum* crate]: https://crates.io/crates/typenum
 [CORDIC]: https://en.wikipedia.org/wiki/CORDIC
