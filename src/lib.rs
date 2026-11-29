@@ -266,7 +266,7 @@ The *const-fixed* crate has these optional feature:
 To enable features, you can add the dependency like this to [*Cargo.toml*]:
 
 ```toml
-[dependencies.fixed]
+[dependencies.const-fixed]
 features = ["serde"]
 version = "0.2"
 ```
